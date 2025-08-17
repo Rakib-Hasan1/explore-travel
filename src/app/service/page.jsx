@@ -22,7 +22,7 @@ export default function ServicePage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 py-16">
           {filteredTours.length > 0 ? (
             filteredTours.map((tour) => (
-              <Link key={tour.id} href={`/services/${tour.id}`}>
+              <Link key={tour.id} href={`/service/${tour.id}`}>
                 <div className="card bg-base-100 hover:scale-105 hover:shadow-md transition">
                   <figure>
                     <Image width={500} height={500} src={tour.img} alt={tour.heading} className="h-56 w-full object-cover" />
