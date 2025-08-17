@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export default function Footer() {
     return (
-        <footer className="bg-base-200 text-base-content rounded-t-xl shadow-lg mt-10 negative">
+        <footer className="bg-base-200 text-base-content rounded-t-xl shadow-lg negative">
             <div className="container mx-auto px-6 py-10 flex flex-col md:flex-row justify-between items-center gap-6">
 
                 {/* Navigation Links */}

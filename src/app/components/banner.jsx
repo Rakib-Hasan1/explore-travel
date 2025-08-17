@@ -6,6 +6,7 @@ import { Navigation, Pagination } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
+import Image from 'next/image';
 
 export default function Banner() {
   return (
@@ -20,24 +21,15 @@ export default function Banner() {
         onSwiper={(swiper) => console.log(swiper)}
       >
         <SwiperSlide>
-          <img src="/images/thailand.jpg" alt="banner-image" className='w-full h-[80vh] object-cover object-center' />
+          <img src="/images/blue-villa.jpg" alt="banner-image" className='w-full h-[80vh] object-cover object-center' />
         </SwiperSlide>
         <SwiperSlide>
-          <img src="/images/blue-villa.jpg" alt="banner-image" className='w-full h-[80vh] object-cover object-center' />
+          <Image width={500} height={500} src="/images/thailand.jpg" alt="banner-image" className='w-full h-[80vh] object-cover object-center' />
         </SwiperSlide>
         <SwiperSlide>
           <img src="/images/landmark.jpg" alt="banner-image" className='w-full h-[80vh] object-cover object-center' />
         </SwiperSlide>
       </Swiper>
-      {/* <div class="swiper">
-        <div class="swiper-wrapper">
-          <div class="swiper-pagination">
-            <img src="/images/beautiful-girl-standing-boat-looking-mountains-ratchaprapha-dam-khao-sok-national-park-surat-thani-province-thailand.jpg" alt="" />
-          </div>
-          <div class="swiper-pagination">
-            <img src="/images/beautiful-girl-standing-boat-looking-mountains-ratchaprapha-dam-khao-sok-national-park-surat-thani-province-thailand.jpg" alt="" />          </div>
-        </div>
-      </div> */}
     </div>
   )
 }
