@@ -13,7 +13,7 @@ export default function ServicePage() {
 
 
   return (
-    <div className='bg-base-300 min-h-screen'>
+    <div className='bg-base-300 min-h-screen negative'>
       <div className='w-11/12 mx-auto py-16'>
         <h2 className='font-bold text-3xl text-primary text-center'>All Destinations & Packages</h2>
         <div className='flex justify-center pt-4 lg:pt-8 max-w-2xl mx-auto'>

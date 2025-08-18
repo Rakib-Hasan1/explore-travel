@@ -25,7 +25,7 @@ export default function ServiceDetailsPage({ params }) {
     };
 
     return (
-        <div className="bg-base-200 min-h-screen">
+        <div className="bg-base-300 min-h-screen negative">
             {/* Hero Image */}
             <div className="relative h-96 w-full">
                 <Image

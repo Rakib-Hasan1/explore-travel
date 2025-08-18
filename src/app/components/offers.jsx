@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import Link from 'next/link'
 import React from 'react'
 
 export default function Offers() {
@@ -10,6 +11,11 @@ export default function Offers() {
                     <div className='flex flex-col gap-4 text-center p-5'>
                         <h2 className='font-semibold text-3xl'>Get special offers, and more from ERT</h2>
                         <p className='text-sm'>Contact us to see secret deals prices drop the moment you sign up!</p>
+                        <Link href={"/service"}>
+                        <button className="max-w-xs mx-auto cursor-pointer px-4 py-2 rounded-xl bg-yellow-500 hover:bg-yellow-600 text-white font-semibold shadow-md transition duration-200"
+                        >Explore Now
+                        </button>
+                        </Link>
                     </div>
                 </div>
             </div>
