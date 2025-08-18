@@ -20,7 +20,7 @@ const About = () => {
       <div className="max-w-6xl mx-auto px-4 py-16 grid grid-cols-1 md:grid-cols-3 gap-8 leading-relaxed text-gray-700">
         {/* Full width section */}
         <div className="md:col-span-3">
-          <h2 className="text-2xl font-semibold mb-4">Who We Are</h2>
+          <h2 className="text-2xl font-semibold mb-4 text-primary">Who We Are</h2>
           <p>
             Destination Explorer is built for curious travelers who believe that every
             journey should be unique and meaningful. Our platform connects you with
@@ -32,7 +32,7 @@ const About = () => {
 
         {/* 1/3 column */}
         <div>
-          <h2 className="text-2xl font-semibold mb-4">Our Mission</h2>
+          <h2 className="text-2xl font-semibold mb-4 text-primary">Our Mission</h2>
           <p>
             Our mission is simple — make travel accessible, enjoyable, and unforgettable.
             From hidden gems to world wonders, we guide you through experiences that match
@@ -43,7 +43,7 @@ const About = () => {
 
         {/* 2/3 column */}
         <div className="md:col-span-2">
-          <h2 className="text-2xl font-semibold mb-4">Our Story</h2>
+          <h2 className="text-2xl font-semibold mb-4 text-primary">Our Story</h2>
           <p>
             Founded by passionate explorers, Destination Explorer grew from the desire to
             bridge the gap between travelers and authentic experiences. We believe travel
@@ -61,7 +61,7 @@ const About = () => {
 
         {/* Tall row-span section */}
         <div className="md:row-span-2 md:col-span-2 flex flex-col justify-center">
-          <h2 className="text-2xl font-semibold mb-4">Why Choose Us?</h2>
+          <h2 className="text-2xl font-semibold mb-4 text-primary">Why Choose Us?</h2>
           <p>
             We combine technology with human expertise to craft personalized experiences.
             Whether you seek adventure, relaxation, or cultural immersion, we ensure your
@@ -77,7 +77,7 @@ const About = () => {
 
         {/* Closing section full width */}
         <div className="md:col-span-3">
-          <h2 className="text-2xl font-semibold mb-4">Our Promise</h2>
+          <h2 className="text-2xl font-semibold mb-4 text-primary">Our Promise</h2>
           <p>
             We promise to keep exploration simple yet extraordinary. From first-time
             adventurers to seasoned travelers, Destination Explorer is your trusted
