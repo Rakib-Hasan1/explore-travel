@@ -51,7 +51,7 @@ Built with **Next.js 15**, **React 19**, **Tailwind CSS 4**, and **DaisyUI 5** f
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/travel-booking.git
+   git clone https://github.com/Rakib-Hasan1/explore-travel.git
    cd travel-booking
    
 2. **Install dependencies**
