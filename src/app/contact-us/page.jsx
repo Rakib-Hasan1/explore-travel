@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import { useForm } from "react-hook-form";
+import toast from "react-hot-toast";
 
 const ContactUs = () => {
   const {
@@ -12,6 +13,7 @@ const ContactUs = () => {
 
   const onSubmit = (data) => {
     console.log("Form Submitted:", data);
+    toast.success("Message sent to our team");
     reset();
   };
 
@@ -97,8 +99,8 @@ const ContactUs = () => {
 
             {/* Submit Button */}
             <button
+              className="btn btn-primary w-full rounded-md"
               type="submit"
-              className="w-full bg-blue-600 text-white py-2 rounded-lg font-medium hover:bg-blue-700 transition"
             >
               Send Message
             </button>

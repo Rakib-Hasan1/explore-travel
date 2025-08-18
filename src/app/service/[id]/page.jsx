@@ -21,7 +21,7 @@ export default function ServiceDetailsPage({ params }) {
 
         bookings.push(tour);
         localStorage.setItem("bookings", JSON.stringify(bookings));
-        toast.success("Successfully Booked");
+        toast.success("Booked Successfully");
     };
 
     return (

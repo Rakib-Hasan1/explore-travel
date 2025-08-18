@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "./components/navbar";
 import Footer from "./components/footer";
 import { Toaster } from "react-hot-toast";
+import { ErrorBoundary } from "next/dist/client/components/error-boundary";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,12 +26,14 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Navbar/>
+        <Navbar />
         <div className="min-h-screen">
-          {children}
-          <Toaster position="top-right" reverseOrder={false}/>
+          <ErrorBoundary>
+            {children}
+          </ErrorBoundary>
+          <Toaster position="top-right" reverseOrder={false} />
         </div>
-        <Footer/>
+        <Footer />
       </body>
     </html>
   );

@@ -10,7 +10,8 @@ export default function Footer() {
                 {/* Navigation Links */}
                 <nav className="flex flex-wrap justify-center md:justify-start gap-6">
                     <Link href="/" className="link link-hover hover:text-primary transition-colors">Home</Link>
-                    <Link href="/service" className="link link-hover hover:text-primary transition-colors">Service</Link>
+                    <Link href="/service" className="link link-hover hover:text-primary transition-colors">Services</Link>
+                    <Link href="/booking" className="link link-hover hover:text-primary transition-colors">Booked Services</Link>
                     <Link href="/about-us" className="link link-hover hover:text-primary transition-colors">About Us</Link>
                     <Link href="/contact-us" className="link link-hover hover:text-primary transition-colors">Contact Us</Link>
                 </nav>
