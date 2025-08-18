@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ✈️ Travel Booking Website
 
-## Getting Started
+A modern travel booking web application where users can explore destinations, view details, and book their trips.  
+Built with **Next.js 15**, **React 19**, **Tailwind CSS 4**, and **DaisyUI 5** for a fast, responsive, and modern UI.  
 
-First, run the development server:
+---
 
-```bash
+## 🚀 Features
+
+- 🏝️ Browse and view travel destinations  
+- 📖 About page with responsive layout  
+- 📩 Contact page with form validation (via **react-hook-form**)  
+- 👜 Book tours and manage bookings (saved in **localStorage**)  
+- ⚡ Global loading and error handling  
+- 🎨 Modern UI with **DaisyUI components**  
+- 📱 Fully responsive design  
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework:** [Next.js 15](https://nextjs.org/)  
+- **UI Styling:** [Tailwind CSS 4](https://tailwindcss.com/), [DaisyUI 5](https://daisyui.com/)  
+- **Forms:** [React Hook Form](https://react-hook-form.com/)  
+- **Notifications:** [React Hot Toast](https://react-hot-toast.com/)  
+- **Icons:** [React Icons](https://react-icons.github.io/react-icons/)  
+- **Carousel/Slider:** [Swiper](https://swiperjs.com/)  
+
+---
+
+## 📦 Dependencies
+
+### Core
+- `next@15.4.6`  
+- `react@19.1.0`  
+- `react-dom@19.1.0`  
+
+### UI & Styling
+- `tailwindcss@^4.1.12`  
+- `daisyui@^5.0.50`  
+
+### Forms & Utilities
+- `react-hook-form@^7.62.0`  
+- `react-hot-toast@^2.6.0`  
+- `react-icons@^5.5.0`  
+- `swiper@^11.2.10`  
+
+---
+
+## ⚙️ Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/travel-booking.git
+   cd travel-booking
+   
+2. **Install dependencies**
+
+npm install
+
+2. **Run the development server**
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. **Open http://localhost:3000 in your browser**
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+🌍 [Live Demo](https://travel-booking-beryl.vercel.app/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+📌 Notes
 
-## Learn More
+Bookings are stored in localStorage (client-side).
 
-To learn more about Next.js, take a look at the following resources:
+Ensure you are running in the browser to avoid "localStorage is not defined" errors.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+👨‍💻 Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Developed with ❤️ by MD Rakib Hasan
