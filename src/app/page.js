@@ -13,7 +13,6 @@ export default function page() {
       <Features/>
       <ServiceCards/>
       <Offers/>
-      
     </div>
   )
 }
